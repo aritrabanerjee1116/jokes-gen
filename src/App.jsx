@@ -1,5 +1,5 @@
 import React from 'react'
-import Routing from './routing/routing'
+import Routing from './routing/routing.jsx'
 
 const App = () => {
   return (
