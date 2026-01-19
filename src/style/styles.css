@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f172a, #1e293b, #312e81);
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.jokeBox {
+  width: 100%;
+  max-width: 520px;
+  padding: 25px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0px 10px 35px rgba(0, 0, 0, 0.35);
+  text-align: center;
+  color: white;
+}
+
+.jokeBox h1 {
+  margin-bottom: 15px;
+}
+
+.jokeContent h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.jokeContent p {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+button {
+  margin-top: 18px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #38bdf8, #6366f1);
+  color: white;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.loadingText {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.errorText {
+  margin-top: 10px;
+  color: #ffb4b4;
+  font-weight: bold;
+}
